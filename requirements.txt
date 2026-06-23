@@ -3,3 +3,5 @@ uvicorn[standard]==0.32.0
 pydantic[email]==2.9.2
 pydantic-settings==2.6.0
 python-dotenv==1.0.1
+supabase==2.15.2
+resend==2.10.0
